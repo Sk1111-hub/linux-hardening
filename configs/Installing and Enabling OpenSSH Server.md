@@ -1,7 +1,4 @@
-# 07/28/2026 
-
-## Overview
-Notes on hardening steps taken to secure this VM/box, including rationale for each change.
+# 07/28/2026
 
 ## 1. System Updates
 ```bash
