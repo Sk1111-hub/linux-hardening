@@ -1,4 +1,4 @@
-# Linux Hardening Cheatsheet
+# Cheatsheet
 
 Quick-reference commands used throughout the hardening process. For full context and reasoning behind each step, see 
 [`configs/`](../configs).
