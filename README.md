@@ -3,8 +3,6 @@
 This repo documents my hands-on journey learning Linux through building, breaking and fixing things with a focus on
 Security and Systems Administration.
 
-##Projects
-
 
 ## Structure
 
