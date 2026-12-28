@@ -2,7 +2,7 @@
 
 #Harding Audit
 
-echo "=== Hardening Audit: $(hostname) ==="
+echo "=== SSH Audit: $(hostname) ==="
 
 root_login=$(sudo sshd -T 2>/dev/null | awk '/^permitrootlogin/ {print $2}')
 
