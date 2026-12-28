@@ -1,7 +1,7 @@
 # Scripts
 
 ### Date: 2026-12-28
-I've been learning bash scripting and to practice my skills I made this simple script that checks whether Root SSH login access is permitted or not. Disabling root SSH login stops attackers from directly attacking the one account(root) that has full control of my system and whose username is basically universal
+I've been learning bash scripting and to practice this new skill I made this simple script that checks whether root SSH login access is permitted or not. Disabling root SSH login stops attackers from directly attacking the one account(root) that has full control of my system and whose username is basically universal.
 
 ```bash
 #!/bin/bash
